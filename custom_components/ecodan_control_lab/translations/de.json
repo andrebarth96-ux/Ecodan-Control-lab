@@ -1,1 +1,1 @@
-
+{"config":{"step":{"user":{"title":"Ecodan Control Lab","description":"Lokale, rein lesende Aufzeichnung. Einrichtung auch bei Offline-Bridge möglich. Optional einen unabhängigen Stromleistungssensor auswählen.","data":{"prefix":"Ecodan-Sensorpräfix","power_entity":"Elektrischer Leistungssensor (optional)"}}},"error":{"invalid_prefix":"Ein Sensorpräfix eingeben, das mit einem Unterstrich endet."},"abort":{"already_configured":"Control Lab ist bereits eingerichtet."}}}
