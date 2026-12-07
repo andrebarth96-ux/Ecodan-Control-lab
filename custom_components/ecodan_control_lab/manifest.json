@@ -1,0 +1,17 @@
+{
+  "domain": "ecodan_control_lab",
+  "name": "Ecodan Control Lab",
+  "version": "0.3.0",
+  "dependencies": [
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/andrebarth96-ux/Ecodan-Control-lab",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "config_flow": true,
+  "codeowners": [
+    "@andrebarth96-ux"
+  ],
+  "integration_type": "service",
+  "issue_tracker": "https://github.com/andrebarth96-ux/Ecodan-Control-lab/issues"
+}
